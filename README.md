@@ -1,6 +1,6 @@
-# FastAPI Authentication Practice
+# FastAPI Authentication 
 
-A simple authentication system built with FastAPI while learning from the official documentation.
+A simple authentication system built with FastAPI while learning.
 
 ## What it does
 - User registration with password hashing
