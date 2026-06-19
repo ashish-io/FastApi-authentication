@@ -1,6 +1,6 @@
 # FastAPI Authentication 
 
-A simple authentication system built with FastAPI while learning.
+A simple authentication system built with FastAPI.
 
 ## What it does
 - User registration with password hashing
